@@ -12,8 +12,6 @@ jobs:
     runs-on: ubuntu-latest
     env:
       ADMIN_PASSWORD: ci-only-test-password
-          env:
-      ADMIN_PASSWORD: ci-only-test-password
       GRAFANA_PASSWORD: ci-only-test-password
     steps:
       - uses: actions/checkout@v6
