@@ -1,4 +1,6 @@
-services:
+include:
+  - docker-compose.monitoring.yml
+  services:
   api:
     build:
       context: ./backend
